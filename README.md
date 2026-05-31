@@ -80,11 +80,10 @@ ensemble_pred = (
 image-reconstruction-under-corruption/
 │
 ├── notebook.ipynb          # Full training + inference notebook (Kaggle)
-├── README.md               # This file
-└── submission.csv          # Final submission (generated at runtime)
+└── README.md               # Project documentation
 ```
 
-> **Note:** Dataset is not included (Kaggle competition data). See Data Setup below.
+> **Note:** Competition dataset and generated submission files are not included in this repository. The notebook creates the final `submission.csv` during runtime when executed with the Kaggle competition dataset.
 
 ---
 
